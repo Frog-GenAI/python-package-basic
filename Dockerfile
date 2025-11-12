@@ -8,7 +8,8 @@ COPY requirements.txt .
 # Install dependencies
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy the package source
+# Copy package configuration and source
+COPY pyproject.toml .
 COPY src/ ./src/
 
 # Install the package
