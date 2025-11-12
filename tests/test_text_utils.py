@@ -21,5 +21,5 @@ def test_reverse_string():
 def test_count_words():
     assert count_words("Hello world") == 2
     assert count_words("Hello world from Python") == 4
-    assert count_words("") == 1  # empty string splits to ['']
+    assert count_words("") == 0  # empty string has no words
 
