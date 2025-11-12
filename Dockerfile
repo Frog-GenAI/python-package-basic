@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM yaronl55.jfrog.io/docker/python:3.11-slim
 
 WORKDIR /app
 
